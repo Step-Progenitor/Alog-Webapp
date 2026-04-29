@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 60" fill="none">
+  <!-- Icon mark -->
+  <g transform="translate(0, 5)">
+    <!-- Angular A shape - sharp geometric -->
+    <polygon points="25,2 8,48 16,48 25,22 34,48 42,48" fill="url(#logoGrad)" opacity="0.15"/>
+    <polygon points="25,2 8,48 14,48 25,18 36,48 42,48" fill="none" stroke="url(#logoGrad)" stroke-width="2.5" stroke-linejoin="round"/>
+    <!-- Crossbar with circuit feel -->
+    <line x1="13" y1="34" x2="37" y2="34" stroke="url(#logoGrad)" stroke-width="2"/>
+    <circle cx="13" cy="34" r="2" fill="#00d4aa"/>
+    <circle cx="37" cy="34" r="2" fill="#6366f1"/>
+    <!-- Small tick marks on crossbar -->
+    <line x1="20" y1="31" x2="20" y2="34" stroke="#00d4aa" stroke-width="1.5" opacity="0.6"/>
+    <line x1="25" y1="31" x2="25" y2="34" stroke="#00d4aa" stroke-width="1.5" opacity="0.6"/>
+    <line x1="30" y1="31" x2="30" y2="34" stroke="#00d4aa" stroke-width="1.5" opacity="0.6"/>
+  </g>
+  <!-- ALOG text -->
+  <text x="56" y="40" font-family="'JetBrains Mono', 'Courier New', monospace" font-size="28" font-weight="700" letter-spacing="4" fill="url(#logoGrad)">ALOG</text>
+  <!-- Gradient definition -->
+  <defs>
+    <linearGradient id="logoGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00d4aa"/>
+      <stop offset="100%" stop-color="#6366f1"/>
+    </linearGradient>
+  </defs>
+</svg>
